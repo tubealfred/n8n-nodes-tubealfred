@@ -64,6 +64,8 @@ The TubeAlfred node supports:
 
 The node is marked `usableAsTool`, so n8n AI Agent workflows can call it as a tool after credentials are configured.
 
+For a compact response in scheduled credit checks, use the [REST billing summary](https://tubealfred.com/docs/guides/api-concepts#check-credit-balance-and-usage) from an HTTP Request node.
+
 ## Example
 
 Fetch a transcript for a YouTube video:
